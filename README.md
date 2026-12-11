@@ -51,13 +51,10 @@ The analysis follows a single linear notebook (`aus_financial_stress_analysis.ip
 | Section | Focus |
 |-------|------|
 | 0. Setup & Imports | Library imports, display settings |
-| 1. Data Loading & Quality Checks | Shape validation, missing values, dtype checks | 
+| 1. Data quality & Structural Overview | Shape validation, missing values, dtype checks | 
 | 2. Financial Stress Score — Distribution | National distribution, stress bands | 
-| 3. Stress Trends Over Time (2022–2026) | Quarterly trend, RBA rate hike annotations | 
-| 4. State-Level Heatmap | Stress by state & quarter | 
-| 5. Segment Analysis |	Breakdown by household type, age, employment | 
-| 6. Stress Components Deep Dive | Housing ratio, savings rate, correlation matrix, debt load | 
-| 7. Business Insights & Recommendations | Narrative synthesis, segment prioritisation | 
+| 3. Stress Components — Deep Dive | Housing-to-Income trend, savings deterioration, stress drivers |  
+| 4. Business Insights & Recommendations | Narrative synthesis, segment prioritisation | 
 
 Each section opens with a short Markdown cell stating the business question being answered, followed by the supporting analysis.
 
