@@ -22,7 +22,7 @@
 ## 📌 Business Problem
 Between May 2022 and late 2023, the Reserve Bank of Australia raised interest rates 13 consecutive times — the sharpest tightening cycle in decades — while cost-of-living pressures accelerated across utilities, insurance and everyday expenses.
 > **Which Australian households were under the most financial stress, what drove it and where is it heading by 2029?**
-This project builds a composite Financial Stress Score (0–100) across 5,000 synthetic Australian households observed quarterly from Q1 2022 to Q4 2026, then projects the trajectory forward to 2029 using NumPy polynomial fitting — entirely in Pandas and NumPy, no Machine Learning libraries.
+This project builds a composite Financial Stress Score (0–100) across 5,000 synthetic Australian households observed quarterly from Q1 2022 to Q4 2026 entirely in Pandas and NumPy, no Machine Learning libraries.
 ---
 
 
@@ -57,8 +57,7 @@ The analysis follows a single linear notebook (`aus_financial_stress_analysis.ip
 | 4. State-Level Heatmap | Stress by state & quarter | 
 | 5. Segment Analysis |	Breakdown by household type, age, employment | 
 | 6. Stress Components Deep Dive | Housing ratio, savings rate, correlation matrix, debt load | 
-| 7. Predictive Projection (2027–2029) | NumPy polyfit national and state-level forecasts | 
-| 8. Business Insights & Recommendations | Narrative synthesis, segment prioritisation | 
+| 7. Business Insights & Recommendations | Narrative synthesis, segment prioritisation | 
 
 Each section opens with a short Markdown cell stating the business question being answered, followed by the supporting analysis.
 
